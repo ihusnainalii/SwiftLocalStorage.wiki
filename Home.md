@@ -9,7 +9,7 @@ tvOS 17, watchOS 10 and visionOS 1 or later.
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/ihusnainalii/SwiftLocalStorage.git", from: "1.1.0"),
+    .package(url: "https://github.com/ihusnainalii/SwiftLocalStorage.git", from: "1.1.1"),
 ]
 ```
 
