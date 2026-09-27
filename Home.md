@@ -41,6 +41,7 @@ for try await users in storage.updates(of: User.self) {     // live query for Sw
 
 | Feature | Page |
 |---|---|
+| What happens when you save, read, or watch data | [How It Works](How-It-Works) |
 | Entity CRUD, key-value entries, cache expiration, metadata, repositories | [Getting Started](Getting-Started) |
 | Sorting, paging, closure filters, batched iteration | [Querying](Querying) |
 | Up to three indexed fields per type, in-store filters (`equals`, ranges, `hasPrefix`, `oneOf`), ordering, counts, pages, live indexed queries | [Indexed Fields](Indexed-Fields) |

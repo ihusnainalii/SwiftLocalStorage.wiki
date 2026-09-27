@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 **Guides**
+- [How It Works](How-It-Works)
 - [Getting Started](Getting-Started)
 - [Querying](Querying)
 - [Indexed Fields](Indexed-Fields)
