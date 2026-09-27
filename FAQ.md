@@ -17,9 +17,9 @@ Not yet. The engine protocol is internal while its shape settles. It will be con
 API before 1.0.
 
 **What happens to data already on devices when I update the package?**
-It's kept. The store schema upgrades itself when the store opens: stores from 0.1–0.2.2 (V1) and
-0.2.3–0.5 (V2) move to the current V3 in place. Records written before indexes existed are
-re-indexed on the first indexed query. Your *DTO* changes are yours to migrate, see
+It's kept. The store schema upgrades itself when the store opens: stores from 0.1 to 0.2.2 (V1) and
+0.2.3 to 0.5 (V2) move to the current V3 in place. Records written before indexes existed are
+re-indexed on the first indexed query. Changes to your own DTOs are yours to migrate; see
 [Migrating stored DTOs](https://github.com/ihusnainalii/SwiftLocalStorage#migrating-stored-dtos).
 
 **Does it work with SwiftUI?**

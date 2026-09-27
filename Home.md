@@ -1,8 +1,9 @@
-**SwiftLocalStorage** persists your existing `Codable` DTOs through SwiftData, with no `@Model` classes.
-Your API models stay the single source of truth: no mirrored entity layer, no mapping code, and no
-SwiftData types in your domain.
+SwiftLocalStorage saves the `Codable` structs your app already has, using SwiftData under the hood.
+You don't write `@Model` classes or mapping code, and SwiftData never leaks into your domain layer.
+The structs your API returns are the same ones you store.
 
-Zero dependencies • Swift 6 strict concurrency • iOS 17+, macOS 14+, tvOS 17+, watchOS 10+, visionOS 1+
+It has no dependencies, is built for Swift 6 strict concurrency, and runs on iOS 17, macOS 14,
+tvOS 17, watchOS 10 and visionOS 1 or later.
 
 ## Install
 
@@ -14,7 +15,7 @@ dependencies: [
 
 In Xcode: **File ▸ Add Package Dependencies…**, paste the repository URL and choose **Up to Next Major Version**.
 
-## Thirty-second tour
+## A quick look
 
 ```swift
 import SwiftLocalStorage
@@ -36,7 +37,7 @@ for try await users in storage.updates(of: User.self) {     // live query for Sw
 }
 ```
 
-## What you get
+## Where to go next
 
 | Feature | Page |
 |---|---|
@@ -53,7 +54,7 @@ for try await users in storage.updates(of: User.self) {     // live query for Sw
 
 ## More
 
-- [README](https://github.com/ihusnainalii/SwiftLocalStorage#readme): the full guide, including a complete worked example.
+- The [README](https://github.com/ihusnainalii/SwiftLocalStorage#readme) has the full guide and a complete worked example.
 - [Releases](https://github.com/ihusnainalii/SwiftLocalStorage/releases) and [CHANGELOG](https://github.com/ihusnainalii/SwiftLocalStorage/blob/main/CHANGELOG.md).
-- DocC: each release attaches a static documentation archive.
+- Every release comes with a static DocC archive you can host yourself.
 - [Contributing](https://github.com/ihusnainalii/SwiftLocalStorage/blob/main/CONTRIBUTING.md) • [Security policy](https://github.com/ihusnainalii/SwiftLocalStorage/blob/main/SECURITY.md) • [Discussions](https://github.com/ihusnainalii/SwiftLocalStorage/discussions)
