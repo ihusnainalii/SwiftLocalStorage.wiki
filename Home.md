@@ -57,4 +57,4 @@ for try await users in storage.updates(of: User.self) {     // live query for Sw
 - The [README](https://github.com/ihusnainalii/SwiftLocalStorage#readme) has the full guide and a complete worked example.
 - [Releases](https://github.com/ihusnainalii/SwiftLocalStorage/releases) and [CHANGELOG](https://github.com/ihusnainalii/SwiftLocalStorage/blob/main/CHANGELOG.md).
 - Every release comes with a static DocC archive you can host yourself.
-- [Contributing](https://github.com/ihusnainalii/SwiftLocalStorage/blob/main/CONTRIBUTING.md) • [Security policy](https://github.com/ihusnainalii/SwiftLocalStorage/blob/main/SECURITY.md) • [Discussions](https://github.com/ihusnainalii/SwiftLocalStorage/discussions)
+- Want to help? Read [Contributing](https://github.com/ihusnainalii/SwiftLocalStorage/blob/main/CONTRIBUTING.md). Found a security problem? See the [security policy](https://github.com/ihusnainalii/SwiftLocalStorage/blob/main/SECURITY.md). Questions go to [Discussions](https://github.com/ihusnainalii/SwiftLocalStorage/discussions).
